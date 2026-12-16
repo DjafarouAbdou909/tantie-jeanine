@@ -9,7 +9,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("m")</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 34'%3E%3Crect width='44' height='34' rx='8' fill='%230b0907'/%3E%3Cpath d='M22 4c2 6 9 9 9 16a9 9 0 0 1-18 0c0-4 2-6 4-8 0 3 1 4 3 4 0-4-1-8 2-12z' fill='none' stroke='%23f2b36b' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="fr_CI">
+<meta property="og:title" content="Le Charbon Chez Jeanine · Grillades et cuisine ivoirienne à Abidjan">
+<meta property="og:description" content="Poulet braisé, poisson grillé, kédjénous et grandes sauces ivoiriennes, à Marcory et à la Riviera Bonoumin. Commande sur WhatsApp.">
+<meta property="og:image" content="img/jeanine/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Restaurant","name":"Le Charbon Chez Jeanine (Marcory)","servesCuisine":["Ivoirienne","Africaine","Grillades"],"telephone":"+2250707304141","address":{"@type":"PostalAddress","streetAddress":"Rue de la Balance, 303","addressLocality":"Marcory, Abidjan","addressCountry":"CI"},"openingHours":"Mo-Su 09:00-20:00","currenciesAccepted":"XOF","hasMenu":"#menu","image":"img/jeanine/og.jpg"},
+{"@type":"Restaurant","name":"Le Charbon Chez Jeanine (Riviera Bonoumin)","servesCuisine":["Ivoirienne","Africaine","Grillades"],"telephone":["+2250707304141","+2250505221414","+2250707622722"],"address":{"@type":"PostalAddress","streetAddress":"Rue I10 291","addressLocality":"Cocody, Abidjan","addressCountry":"CI"},"currenciesAccepted":"XOF","hasMenu":"#menu"}]}
+</script>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("m");setTimeout(()=>{if(!window.__ok)document.documentElement.classList.remove("m")},2500)}</script>
 <style>
 :root{color-scheme:dark;--bg:#0b0907;--bg2:#13100d;--ink:#efe8dd;--mut:#a69c8e;--line:#efe8dd24;--acc:#f2b36b;--sf:"Cormorant Garamond",Georgia,serif;--ss:Manrope,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -84,7 +97,7 @@ nav.main a{padding:6px 0;color:#efe8ddcc;transition:color .3s}nav.main a:hover{c
 .chip img{width:100%;height:100%;object-fit:cover}.m .sh:not(.in) .chip{width:0}
 .sub{text-align:center;color:var(--mut);margin-top:16px}
 .flt{display:flex;justify-content:center;gap:22px;margin:30px 0 46px;flex-wrap:wrap}
-.flt button{background:none;border:0;color:var(--mut);font:500 12.5px var(--ss);text-transform:uppercase;cursor:pointer;padding:10px 2px;border-bottom:1px solid transparent}
+.flt button{min-height:44px;background:none;border:0;color:var(--mut);font:500 12.5px var(--ss);text-transform:uppercase;cursor:pointer;padding:10px 2px;border-bottom:1px solid transparent}
 .flt button[aria-pressed=true]{color:var(--ink);border-color:var(--acc)}
 .trk{display:flex;gap:clamp(18px,3vw,48px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(4vw,16px) 6px;scrollbar-width:none}.trk::-webkit-scrollbar{display:none}
 .it{flex:none;width:clamp(250px,27vw,380px);scroll-snap-align:center}
@@ -98,7 +111,13 @@ nav.main a{padding:6px 0;color:#efe8ddcc;transition:color .3s}nav.main a:hover{c
 .rnd{width:44px;height:44px;border-radius:50%;border:1px solid #efe8dd55;background:none;color:var(--ink);cursor:pointer;font-size:16px;flex:none;transition:background .3s,color .3s}.rnd:hover{background:var(--ink);color:var(--bg)}
 .menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,6vw,90px);margin-top:clamp(56px,8vw,100px)}
 .menu>h3{grid-column:1/-1;text-align:center;margin-bottom:34px;font-size:28px;font-weight:300}
-.mg{margin-bottom:46px}.mg h4{font:300 26px var(--sf);text-transform:uppercase;margin:0}.mgs{color:var(--mut);font-size:12.5px;margin:4px 0 14px}
+.mg{margin-bottom:46px}.mg h4{font:300 26px var(--sf);text-transform:uppercase;margin:0}
+.mg summary{list-style:none;display:flex;align-items:baseline;justify-content:space-between;gap:12px}.mg summary::-webkit-details-marker{display:none}
+.mg summary .n{font-size:12px;color:var(--mut);display:none;white-space:nowrap}
+@media(min-width:701px){.mg summary{pointer-events:none}}
+@media(max-width:700px){.mg{margin-bottom:0;border-bottom:1px solid var(--line)}.mg summary{cursor:pointer;min-height:64px;align-items:center;padding:8px 0}.mg summary .n{display:inline;margin-left:auto}
+ .mg summary::after{content:"";width:9px;height:9px;border-right:1px solid var(--acc);border-bottom:1px solid var(--acc);transform:rotate(45deg) translateY(-3px);transition:transform .3s;flex:none;margin-left:8px}
+ .mg[open] summary::after{transform:rotate(225deg)}.mg[open]{padding-bottom:18px}.mg .mgs{margin-top:-6px}.menu li{padding:12px 0}.menu>h3{margin-bottom:14px}}.mgs{color:var(--mut);font-size:12.5px;margin:4px 0 14px}
 .menu ul{list-style:none;margin:0;padding:0}
 .menu li{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;padding:13px 0;border-bottom:1px solid var(--line)}
 .menu li span{font:400 19px var(--sf);text-transform:uppercase;transition:color .3s}.menu li:hover span{color:var(--acc)}
@@ -136,7 +155,8 @@ nav.main a{padding:6px 0;color:#efe8ddcc;transition:color .3s}nav.main a:hover{c
 .exp .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,80px);align-items:start}
 .exp .st{position:sticky;top:120px;display:grid;gap:26px}.exp .st p{color:var(--mut);max-width:36ch}
 .pics{display:grid;gap:clamp(18px,3vw,40px)}
-.pic{position:sticky;top:calc(110px + var(--k,0)*26px);aspect-ratio:4/3.1;margin:0}.pic .cl{position:absolute;inset:0}
+.pic{position:sticky;top:calc(110px + var(--k,0)*26px);aspect-ratio:4/3.1;margin:0;transform-origin:50% 0}
+.pic::after{content:"";position:absolute;inset:0;background:#0b0907;opacity:var(--dk,0);pointer-events:none;z-index:2}.pic .cl{position:absolute;inset:0}
 .pic figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 24px 22px;background:linear-gradient(#0b090700,#0b0907d9);z-index:1}
 .pic h3{font-size:clamp(20px,2vw,26px)}.pic figcaption p{font-size:13.5px;color:#efe8ddcc;max-width:40ch;margin-top:6px}
 @media(max-width:860px){.exp .wrap{grid-template-columns:1fr}.exp .st{position:static}}
@@ -163,7 +183,31 @@ footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;f
 .wm{font:300 clamp(30px,10vw,180px)/.85 var(--sf);text-transform:uppercase;letter-spacing:-.03em;color:#efe8dd14;text-align:center;margin:clamp(40px,6vw,80px) 0 20px;white-space:nowrap}
 footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
 .bar{display:none}
-@media(max-width:760px){.bar{display:flex;gap:8px;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:40;padding:6px;border-radius:999px;background:#0b0907e6;border:1px solid var(--line);transform:translateY(160%);transition:transform .5s}.bar.vis{transform:none}.bar .pill{flex:1}footer{padding-bottom:96px}}
+.bar .bx{display:none}.bar.cv .bn{display:none}.bar.cv .bx{display:flex}
+.bar .btot{flex:1;display:none;flex-direction:column;justify-content:center;padding-left:14px;line-height:1.1}.bar.cv .btot{display:flex}
+.btot small{font-size:10.5px;color:var(--mut);text-transform:uppercase}.btot b{font:400 21px var(--sf);color:var(--acc);font-weight:400}
+.bar.kb{transform:translateY(160%)!important}
+@media(max-width:760px){.bar .pill{padding:0 12px}.bar{display:flex;gap:8px;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:40;padding:6px;border-radius:999px;background:#0b0907f7;border:1px solid var(--line);transform:translateY(160%);transition:transform .5s}.bar.vis{transform:none}.bar .pill{flex:1}footer{padding-bottom:96px}}
+.calls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}.calls .pill{min-height:42px;padding:0 16px;text-transform:none;font-size:13.5px}
+.pill.ic::before{content:"";width:14px;height:14px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;flex:none}
+.pill{gap:8px}
+.tel{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z'/%3E%3C/svg%3E")}
+.wai{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.7 11.7 0 0 1-4.6-4.1c-.3-.5-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.1z'/%3E%3C/svg%3E")}
+.it .pill{min-height:40px;margin-top:4px}
+.pnl-x{margin-top:auto;display:grid;gap:10px;padding-top:24px}.panel .pnl-x .pill{min-height:52px;font:500 13px var(--ss);text-transform:uppercase;padding:0 22px;border:1px solid #efe8dd66}.panel .pnl-x .pill.f{border-color:var(--acc)}.pnl-x p{font-size:13px;color:var(--mut);text-align:center}
+.hint{display:none;font-size:12px;color:var(--mut);margin:-26px 0 18px}
+@media(max-width:980px){.hint{display:block}}
+@media(max-width:760px){
+ a,button,label,summary{-webkit-tap-highlight-color:transparent}
+ .pill:active,.rnd:active{transform:scale(.96)}
+ .stage{min-height:0;padding:30px 0}
+ footer .top a{padding:10px 0;display:inline-block}
+ footer .top div{gap:0 22px}
+ .ctl{gap:10px}.ctl .pill{padding:0 16px}
+ .after{padding-top:28px}
+ .story .wrap{gap:26px}
+ .band{padding-top:64px;padding-bottom:64px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -175,11 +219,11 @@ footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
   <a class="pill f wa" target="_blank" rel="noopener" href="https://wa.me/2250707304141">Commander</a>
   <button class="pill" id="mb" type="button" aria-expanded="false" aria-controls="panel">Menu</button>
 </div></header>
-<div class="panel" id="panel"><button class="pill" id="mc" type="button">Fermer</button><a href="#carte">La carte</a><a href="#atelier">La maison</a><a href="#composer">Composer</a><a href="#comptoir">La braise</a><a href="#infos">Adresses</a></div>
+<div class="panel" id="panel"><button class="pill" id="mc" type="button">Fermer</button><a href="#carte">La carte</a><a href="#atelier">La maison</a><a href="#composer">Composer</a><a href="#comptoir">La braise</a><a href="#infos">Adresses</a><div class="pnl-x"><a class="pill f wa ic wai" target="_blank" rel="noopener" href="https://wa.me/2250707304141">Commander sur WhatsApp</a><a class="pill ic tel" href="tel:+2250707304141">Appeler · 07 07 30 41 41</a><p id="phs"></p></div></div>
 
 <main id="top">
 <section class="hero">
-  <div class="ph"><img src="https://charbon-jeanine-ivorian-table.lovable.app/images/hero.jpg" referrerpolicy="no-referrer" alt="Poulet braisé, poisson grillé, attiéké, alloco et sauces sur une table en bois" fetchpriority="high"></div>
+  <div class="ph"><img src="img/jeanine/hero.webp" alt="Poulet braisé, poisson grillé, attiéké, alloco et sauces sur une table en bois" fetchpriority="high"></div>
   <div class="fk" aria-hidden="true"></div><canvas id="sp" aria-hidden="true"></canvas>
   <div class="tt">
     <small>Le Charbon Chez</small>
@@ -195,7 +239,7 @@ footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
 </section>
 
 <section class="band story"><div class="wrap">
-  <div class="stamp"><div class="cl" data-r style="aspect-ratio:4/5"><img src="https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/d65e9a83-9390-4e44-9179-cfb6d6d15359/paella-aux-fruits-de-mer.webp" referrerpolicy="no-referrer" alt="Paëlla aux fruits de mer"></div><div><span class="vt fu" data-r style="--d:.4s">Braise</span><b class="fu" data-r style="--d:.6s">CJ</b></div></div>
+  <div class="stamp"><div class="cl" data-r style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/jeanine/paella.webp" alt="Paëlla aux fruits de mer"></div><div><span class="vt fu" data-r style="--d:.4s">Braise</span><b class="fu" data-r style="--d:.6s">CJ</b></div></div>
   <h2 class="ln" data-r>La cuisine africaine, cuite au feu de bois et de braise</h2>
   <p class="fu" data-r style="--d:.15s">Au Charbon Chez Jeanine, la cuisine africaine se partage avec générosité. Grillades cuites au charbon, kédjénous mijotés, sauces traditionnelles et poissons frais ou fumés : chaque plat est préparé pour réunir les amoureux des bonnes saveurs, sur place ou en livraison.</p>
   <a class="pill fu" data-r style="--d:.25s" href="#atelier">Découvrir la maison</a>
@@ -204,7 +248,7 @@ footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
 <div class="mq" id="mq" aria-hidden="true"><div id="mq1"></div><div id="mq2"></div></div>
 
 <section class="band" id="carte" style="padding-left:0;padding-right:0">
-  <div class="sh ln" data-r><h2>Nos</h2><span class="chip"><img src="https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/4ef88147-809d-4664-b50a-a3b278774c09/plateau-de-brochettes.webp" referrerpolicy="no-referrer" alt=""></span><h2>spécialités</h2></div>
+  <div class="sh ln" data-r><h2>Nos</h2><span class="chip"><img loading="lazy" decoding="async" src="img/jeanine/plateau.webp" alt=""></span><h2>spécialités</h2></div>
   <p class="sub fu" data-r>Photos de nos plats. Choisissez, puis commandez sur WhatsApp.</p>
   <div class="flt" id="flt" role="group" aria-label="Filtrer les spécialités"></div>
   <div class="trk" id="trk" tabindex="0" aria-label="Nos spécialités, faire défiler"></div>
@@ -220,6 +264,7 @@ footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
     <div class="brk"><span class="lab fu" data-r>Chaque jour, de la braise à l’assiette</span><h2 class="ln" data-r>Une braise,<br>cinq gestes</h2></div>
     <div class="brk fu" data-r style="--d:.2s"><p>Ce que prépare la maison avant que le plat n’arrive à votre table.</p></div>
   </div>
+  <p class="hint">Faites glisser pour voir les cinq gestes →</p>
   <div class="cols" id="cols"></div>
 </div></section>
 
@@ -241,30 +286,30 @@ footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
   <div class="st">
     <div class="brk"><span class="lab">Sur place ou en livraison</span><h2 class="ln" data-r>La même carte, deux adresses</h2></div>
     <div class="brk fu" data-r style="--d:.15s"><p>Installez-vous à Marcory ou à la Riviera Bonoumin, ou faites-vous livrer : la commande se passe sur WhatsApp et la livraison s’organise avec nous.</p></div>
-    <a class="lk wa fu" data-r target="_blank" rel="noopener" style="--d:.25s;justify-self:start" href="https://wa.me/2250707304141">Commander sur WhatsApp</a>
+    <a class="pill f wa ic wai fu" data-r target="_blank" rel="noopener" style="--d:.25s;justify-self:start" href="https://wa.me/2250707304141">Commander sur WhatsApp</a>
   </div>
   <div class="pics">
-    <figure class="pic" style="--k:0"><div class="cl" data-r><img src="https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/af9f335c-db04-41f9-8bcd-2e0f8e92211f/poulet-braise-sauce-oignons-et-pommes-sautees.webp" referrerpolicy="no-referrer" alt="Poulet braisé, sauce oignons et pommes sautées"></div><figcaption><h3>Les grillades</h3><p>Poulets, poissons et escargots braisés au charbon, cuits lentement.</p></figcaption></figure>
-    <figure class="pic" style="--k:1"><div class="cl" data-r><img src="https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/dbc4544e-4c28-48a0-8845-f2f41302bf39/sauce-arachide.webp" referrerpolicy="no-referrer" alt="Sauce arachide"></div><figcaption><h3>Les sauces</h3><p>Graine, arachide, claire, djoumgblé, kopè : les grandes sauces ivoiriennes.</p></figcaption></figure>
-    <figure class="pic" style="--k:2"><div class="cl" data-r><img src="https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/8557476b-9c0b-4c5a-bcc4-08a44e6c489e/brochettes-escargots-et-brochettes-de-crevettes.webp" referrerpolicy="no-referrer" alt="Brochettes d’escargots et de crevettes"></div><figcaption><h3>Les brochettes</h3><p>Poulet ou escargot, grillées à la minute, en deux portions.</p></figcaption></figure>
+    <figure class="pic" style="--k:0"><div class="cl" data-r><img loading="lazy" decoding="async" src="img/jeanine/poulet2.webp" alt="Poulet braisé, sauce oignons et pommes sautées"></div><figcaption><h3>Les grillades</h3><p>Poulets, poissons et escargots braisés au charbon, cuits lentement.</p></figcaption></figure>
+    <figure class="pic" style="--k:1"><div class="cl" data-r><img loading="lazy" decoding="async" src="img/jeanine/arachide.webp" alt="Sauce arachide"></div><figcaption><h3>Les sauces</h3><p>Graine, arachide, claire, djoumgblé, kopè : les grandes sauces ivoiriennes.</p></figcaption></figure>
+    <figure class="pic" style="--k:2"><div class="cl" data-r><img loading="lazy" decoding="async" src="img/jeanine/brochettes2.webp" alt="Brochettes d’escargots et de crevettes"></div><figcaption><h3>Les brochettes</h3><p>Poulet ou escargot, grillées à la minute, en deux portions.</p></figcaption></figure>
   </div>
 </div></section>
 
 <section class="band cta2">
   <span class="tag fu" data-r>Dès 9 h</span>
-  <div class="big ln" data-r><span>Un plat<br>à partager</span><span class="chip"><img src="https://charbon-jeanine-ivorian-table.lovable.app/images/hero.jpg" referrerpolicy="no-referrer" alt=""></span><span>Une commande<br>sur WhatsApp</span></div>
+  <div class="big ln" data-r><span>Un plat<br>à partager</span><span class="chip"><img loading="lazy" decoding="async" src="img/jeanine/hero.webp" alt=""></span><span>Une commande<br>sur WhatsApp</span></div>
   <div class="row fu" data-r style="--d:.3s;margin-top:40px"><a class="pill f wa" target="_blank" rel="noopener" href="https://wa.me/2250707304141">Commander sur WhatsApp</a></div>
 </section>
 
 <section class="gal" aria-label="Galerie photo"><span class="lab">Le Charbon Chez Jeanine, en images</span><div class="gt" id="gt"></div></section>
 
 <section class="band" id="infos"><div class="wrap">
-  <div class="sh ln" data-r style="margin-bottom:clamp(40px,6vw,70px)"><h2>Nous</h2><span class="chip"><img src="https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/082c5276-bdfc-43b9-82a3-d8c7d5b436dd/poulet-braise-sauce-verte-et-brochettes-de-pommes-de-terre.webp" referrerpolicy="no-referrer" alt=""></span><h2>trouver</h2></div>
+  <div class="sh ln" data-r style="margin-bottom:clamp(40px,6vw,70px)"><h2>Nous</h2><span class="chip"><img loading="lazy" decoding="async" src="img/jeanine/poulet1.webp" alt=""></span><h2>trouver</h2></div>
   <div class="inf">
     <div class="fu" data-r><h3>Horaires</h3><span class="st8" id="open"></span><ul class="hrs" id="hours"></ul><p class="mut" style="font-size:12.5px;margin-top:12px">Horaires indiqués pour Marcory.</p></div>
     <div class="adr fu" data-r style="--d:.12s"><h3>Adresses</h3>
-      <p class="ml">Marcory</p><p>Rue de la Balance, 303<br>Marcory, Abidjan</p><p><a class="lk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Rue%20de%20la%20Balance%20303%2C%20Marcory%2C%20Abidjan%2C%20C%C3%B4te%20d'Ivoire">Itinéraire</a></p><p><a href="tel:+2250707304141">+225 07 07 30 41 41</a></p>
-      <p class="ml" style="margin-top:26px">Riviera Bonoumin</p><p>Rue I10 291<br>Cocody, Abidjan</p><p><a href="tel:+2250707304141">+225 07 07 30 41 41</a> · <a href="tel:+2250505221414">+225 05 05 22 14 14</a> · <a href="tel:+2250707622722">+225 07 07 62 27 22</a></p></div>
+      <p class="ml">Marcory</p><p>Rue de la Balance, 303<br>Marcory, Abidjan</p><div class="calls"><a class="pill ic tel" href="tel:+2250707304141">07 07 30 41 41</a><a class="pill" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Rue%20de%20la%20Balance%20303%2C%20Marcory%2C%20Abidjan%2C%20C%C3%B4te%20d'Ivoire">Itinéraire</a></div>
+      <p class="ml" style="margin-top:26px">Riviera Bonoumin</p><p>Rue I10 291<br>Cocody, Abidjan</p><div class="calls"><a class="pill ic tel" href="tel:+2250707304141">07 07 30 41 41</a><a class="pill ic tel" href="tel:+2250505221414">05 05 22 14 14</a><a class="pill ic tel" href="tel:+2250707622722">07 07 62 27 22</a></div></div>
     <div class="fu" data-r style="--d:.24s"><h3>Commander</h3>
       <form id="form">
         <label for="nm">Nom<input id="nm" required autocomplete="name"></label>
@@ -276,28 +321,74 @@ footer small{display:block;text-align:center;font-size:12px;color:#efe8dd66}
 </div></section>
 </main>
 
-<div class="bar" id="bar"><a class="pill f wa" target="_blank" rel="noopener" href="https://wa.me/2250707304141">Commander</a><a class="pill" href="#carte">La carte</a></div>
+<div class="bar" id="bar"><a class="pill f wa ic wai bn" target="_blank" rel="noopener" href="https://wa.me/2250707304141">Commander</a><a class="pill ic tel bn" href="tel:+2250707304141" aria-label="Appeler le restaurant">Appeler</a><a class="pill bn" href="#menu">Carte</a><span class="btot"><small>Votre commande</small><b id="btot"></b></span><a class="pill f ic wai bx" id="bsend" target="_blank" rel="noopener" href="#">Envoyer</a></div>
 <footer>
   <div class="top wrap"><div><a href="#carte">La carte</a><a href="#atelier">La maison</a><a href="#composer">Composer</a><a href="#comptoir">La braise</a><a href="#infos">Adresses</a></div><div><span>Marcory · Riviera Bonoumin, Abidjan</span><a href="tel:+2250707304141">07 07 30 41 41</a></div></div>
   <div class="wm">Chez Jeanine</div>
   <small>© 2026 Le Charbon Chez Jeanine · Maquette de refonte · Contenus et photos issus du site actuel</small>
 </footer>
 
+<script type="text/plain" id="csv0">
+Catégorie,Nom,Description,Prix,Disponible
+Nos grillades,Poulet braisé entier,"Doré et parfumé, idéal à partager",6 000 FCFA,oui
+Nos grillades,Demi-poulet braisé,Pour un repas généreux,3 000 FCFA,oui
+Nos grillades,Poulet grillé entier,À la peau croustillante,6 000 FCFA,oui
+Nos grillades,Demi-poulet grillé,Savoureux et bien doré,3 000 FCFA,oui
+Nos grillades,Poisson braisé,Prix selon la taille,dès 2 500 FCFA,oui
+Nos grillades,Poisson grillé,Prix selon la taille,dès 2 500 FCFA,oui
+Nos grillades,Escargot grillé,Deux portions,3 500 / 5 000 FCFA,oui
+Nos kédjénous,Kédjénou de poulet de chair,Le grand classique ivoirien,3 500 / 7 000 FCFA,oui
+Nos kédjénous,Kédjénou de pondeuse,,5 000 / 10 000 FCFA,oui
+Nos kédjénous,Kédjénou de pintade,,7 500 / 15 000 FCFA,oui
+Nos brochettes,Brochette de poulet,Deux portions,3 500 / 7 000 FCFA,oui
+Nos brochettes,Brochette d’escargot,Deux portions,3 500 / 7 000 FCFA,oui
+Nos brochettes,"Pavés de poisson, sauce crème champignons",,10 000 FCFA,oui
+Nos sauces,Sauce graine,À la graine de palme,,oui
+Nos sauces,Sauce gouagouassou,,,oui
+Nos sauces,Sauce arachide,"Onctueuse, à la pâte d’arachide",,oui
+Nos sauces,Sauce claire,Légère et parfumée,,oui
+Nos sauces,Sauce djoumgblé,Au gombo sec,,oui
+Nos sauces,Sauce kopè,,,oui
+Nos sauces,Sauce tikliti,,,oui
+Nos sauces,Sauce gnangnan,,,oui
+Viandes,Poulet fumé,Au goût intense,2 500 FCFA,oui
+Viandes,Côtelette de bœuf,,,oui
+Viandes,Patte de bœuf,,,oui
+Viandes,Tête de bœuf,,,oui
+Viandes,Queue de bœuf,,,oui
+Viandes,Tripes,,,oui
+Viandes,Agouti,Viande de brousse,4 000 FCFA,oui
+Viandes,Biche,Viande de brousse,4 000 FCFA,oui
+Viandes,Hérisson,Viande de brousse,4 000 FCFA,oui
+Viandes,Escargots grillés / sautés,Au choix,5 000 FCFA,oui
+Poissons frais et fumés,"Poissons frais, tous types",Prix selon la taille,dès 2 500 FCFA,oui
+Poissons frais et fumés,Brochet fumé,,3 500 FCFA,oui
+Poissons frais et fumés,Merlu fumé,,2 500 FCFA,oui
+Poissons frais et fumés,Machoiron fumé,,2 500 FCFA,oui
+Accompagnements,Riz foutou,,500 FCFA,oui
+Accompagnements,Foufou,,500 FCFA,oui
+Accompagnements,Placali,À base de manioc,500 FCFA,oui
+Accompagnements,Attiéké,Le couscous de manioc ivoirien,,oui
+Accompagnements,Alloco,Bananes plantain frites,1 000 FCFA,oui
+Accompagnements,Igname,,1 000 FCFA,oui
+Accompagnements,Frites de pomme de terre,,1 000 FCFA,oui
+Accompagnements,Frites d’igname,,1 000 FCFA,oui
+</script>
 <script>
 {
+window.__ok=1;
 const $=id=>document.getElementById(id),M=document.documentElement.classList.contains('m');
-const B='https://charbon-jeanine-ivorian-table.lovable.app/__l5e/assets-v1/';
-const IMG={hero:'https://charbon-jeanine-ivorian-table.lovable.app/images/hero.jpg',
-poulet1:B+'082c5276-bdfc-43b9-82a3-d8c7d5b436dd/poulet-braise-sauce-verte-et-brochettes-de-pommes-de-terre.webp',
-crev:B+'5e46d3d7-0819-41f1-82c6-19a977cb6b9f/crevettes-sautees-et-attieke-aux-legumes.webp',
-paella:B+'d65e9a83-9390-4e44-9179-cfb6d6d15359/paella-aux-fruits-de-mer.webp',
-poulet2:B+'af9f335c-db04-41f9-8bcd-2e0f8e92211f/poulet-braise-sauce-oignons-et-pommes-sautees.webp',
-plateau:B+'4ef88147-809d-4664-b50a-a3b278774c09/plateau-de-brochettes.webp',
-escargots:B+'6636a6e8-1d0c-4cdd-b21c-ca988a0e9f7c/escargots-sautes-sauce-tomate-pimentee.webp',
-brochettes2:B+'8557476b-9c0b-4c5a-bcc4-08a44e6c489e/brochettes-escargots-et-brochettes-de-crevettes.webp',
-salade:B+'345711e2-682b-4b19-afdb-a53579c29403/salade-composee-thon-et-jambon.webp',
-graine:B+'6c9e535b-0bf6-4a90-8c38-e4f2cf7ce0ee/sauce-graine.webp',
-arachide:B+'dbc4544e-4c28-48a0-8845-f2f41302bf39/sauce-arachide.webp'};
+const IMG={hero:'img/jeanine/hero.webp',
+poulet1:'img/jeanine/poulet1.webp',
+crev:'img/jeanine/crev.webp',
+paella:'img/jeanine/paella.webp',
+poulet2:'img/jeanine/poulet2.webp',
+plateau:'img/jeanine/plateau.webp',
+escargots:'img/jeanine/escargots.webp',
+brochettes2:'img/jeanine/brochettes2.webp',
+salade:'img/jeanine/salade.webp',
+graine:'img/jeanine/graine.webp',
+arachide:'img/jeanine/arachide.webp'};
 const MSG='Bonjour LE CHARBON CHEZ JEANINE (Marcory), je souhaite passer une commande.';
 const wa=t=>'https://wa.me/2250707304141?text='+encodeURIComponent(t);
 document.querySelectorAll('a.wa').forEach(a=>a.href=wa(MSG));
@@ -319,7 +410,7 @@ const cats=[['tous','Tout'],['poulet','Poulet'],['brochettes','Brochettes'],['me
 const trk=$('trk');
 const draw=()=>{
  $('flt').innerHTML=cats.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join('');
- trk.innerHTML=dishes.filter(x=>cat==='tous'||x[2]===cat).map(x=>`<article class="it"><div class="fr"><div class="cl"><img src="${IMG[x[4]]}" referrerpolicy="no-referrer" alt="${x[0]}"></div><span class="vt">${x[1]}</span></div><h3>${x[0]}</h3><p>${x[3]}</p><p class="ds">${x[5]}</p><p style="margin-top:14px"><a class="lk" target="_blank" rel="noopener" href="${wa('Bonjour LE CHARBON CHEZ JEANINE (Marcory), je souhaite commander : '+x[0]+'.')}">Commander</a></p></article>`).join('');
+ trk.innerHTML=dishes.filter(x=>cat==='tous'||x[2]===cat).map(x=>`<article class="it"><div class="fr"><div class="cl"><img loading="lazy" decoding="async" src="${IMG[x[4]]}" alt="${x[0]}"></div><span class="vt">${x[1]}</span></div><h3>${x[0]}</h3><p>${x[3]}</p><p class="ds">${x[5]}</p><p style="margin-top:14px"><a class="pill ic wai" target="_blank" rel="noopener" href="${wa('Bonjour LE CHARBON CHEZ JEANINE (Marcory), je souhaite commander : '+x[0]+'.')}">Commander</a></p></article>`).join('');
  trk.scrollLeft=0;prog()};
 const prog=()=>{const m=trk.scrollWidth-trk.clientWidth;$('prg').style.setProperty('--p',m>0?(.12+.88*trk.scrollLeft/m).toFixed(3):1)};
 trk.addEventListener('scroll',prog,{passive:true});
@@ -327,22 +418,32 @@ $('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b
 const step=d=>{const it=trk.querySelector('.it');trk.scrollBy({left:d*(it?it.offsetWidth+40:300),behavior:'smooth'})};
 $('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);draw();
 
-/* carte complète */
-const li=a=>a.map(([n,s,p])=>`<li><span>${n}</span>${p?`<em></em><b>${p}</b>`:''}${s?`<small>${s}</small>`:''}</li>`).join('');
-const grp=(t,s,a)=>`<section class="mg"><h4>${t}</h4>${s?`<p class="mgs">${s}</p>`:''}<ul>${li(a)}</ul></section>`;
-$('mA').innerHTML=grp('Nos grillades','Cuites lentement au charbon',[['Poulet braisé entier','Doré et parfumé, idéal à partager','6 000 FCFA'],['Demi-poulet braisé','Pour un repas généreux','3 000 FCFA'],['Poulet grillé entier','À la peau croustillante','6 000 FCFA'],['Demi-poulet grillé','Savoureux et bien doré','3 000 FCFA'],['Poisson braisé','Prix selon la taille','dès 2 500 FCFA'],['Poisson grillé','Prix selon la taille','dès 2 500 FCFA'],['Escargot grillé','Deux portions','3 500 / 5 000 FCFA']])
-+grp('Nos kédjénous','Mijotés à l’étouffée',[['Kédjénou de poulet de chair','Le grand classique ivoirien','3 500 / 7 000 FCFA'],['Kédjénou de pondeuse','','5 000 / 10 000 FCFA'],['Kédjénou de pintade','','7 500 / 15 000 FCFA']])
-+grp('Nos brochettes','Grillées à la minute',[['Brochette de poulet','Deux portions','3 500 / 7 000 FCFA'],['Brochette d’escargot','Deux portions','3 500 / 7 000 FCFA'],['Pavés de poisson, sauce crème champignons','','10 000 FCFA']])
-+grp('Nos sauces','Les grandes sauces ivoiriennes',[['Sauce graine','À la graine de palme'],['Sauce gouagouassou',''],['Sauce arachide','Onctueuse, à la pâte d’arachide'],['Sauce claire','Légère et parfumée'],['Sauce djoumgblé','Au gombo sec'],['Sauce kopè',''],['Sauce tikliti',''],['Sauce gnangnan','']]);
-$('mB').innerHTML=grp('Viandes','Spécialités de la maison',[['Poulet fumé','Au goût intense','2 500 FCFA'],['Côtelette de bœuf'],['Patte de bœuf'],['Tête de bœuf'],['Queue de bœuf'],['Tripes'],['Agouti','Viande de brousse','4 000 FCFA'],['Biche','Viande de brousse','4 000 FCFA'],['Hérisson','Viande de brousse','4 000 FCFA'],['Escargots grillés / sautés','Au choix','5 000 FCFA']])
-+grp('Poissons frais et fumés','Selon arrivage',[['Poissons frais, tous types','Prix selon la taille','dès 2 500 FCFA'],['Brochet fumé','','3 500 FCFA'],['Merlu fumé','','2 500 FCFA'],['Machoiron fumé','','2 500 FCFA']])
-+grp('Accompagnements','Pour compléter votre plat',[['Riz foutou','','500 FCFA'],['Foufou','','500 FCFA'],['Placali','À base de manioc','500 FCFA'],['Attiéké','Le couscous de manioc ivoirien'],['Alloco','Bananes plantain frites','1 000 FCFA'],['Igname','','1 000 FCFA'],['Frites de pomme de terre','','1 000 FCFA'],['Frites d’igname','','1 000 FCFA']]);
+/* carte complète : lue dans carte-modele.csv (copie intégrée en secours) */
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const parseCSV=txt=>{txt=txt.replace(/^\uFEFF/,'').trim();const sep=(txt.split('\n')[0].match(/;/g)||[]).length>(txt.split('\n')[0].match(/,/g)||[]).length?';':',';
+ const rows=[];let row=[],f='',q=false;
+ for(let i=0;i<txt.length;i++){const c=txt[i];if(q){if(c==='"'){if(txt[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===sep){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&txt[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}
+ row.push(f);rows.push(row);return rows.slice(1).filter(r=>r.some(x=>x.trim()))};
+const SUB={'Nos grillades':'Cuites lentement au charbon','Nos kédjénous':'Mijotés à l’étouffée','Nos brochettes':'Grillées à la minute','Nos sauces':'Les grandes sauces ivoiriennes','Viandes':'Spécialités de la maison','Poissons frais et fumés':'Selon arrivage','Accompagnements':'Pour compléter votre plat'};
+const drawCarte=txt=>{
+ const groups=[];
+ for(const [c,n,ds,pr,av] of parseCSV(txt)){if(!c||!n||/^(non|no|0)$/i.test((av||'').trim()))continue;let g=groups.find(x=>x.t===c.trim());if(!g)groups.push(g={t:c.trim(),a:[]});g.a.push([n.trim(),(ds||'').trim(),(pr||'').trim()])}
+ if(!groups.length)return;
+ const html=g=>`<details class="mg" open><summary><h4>${esc(g.t)}</h4><span class="n">${g.a.length} ${g.a.length>1?'plats':'plat'}</span></summary>${SUB[g.t]?`<p class="mgs">${esc(SUB[g.t])}</p>`:''}<ul>${g.a.map(([n,ds,pr])=>`<li><span>${esc(n)}</span>${pr?`<em></em><b>${esc(pr)}</b>`:''}${ds?`<small>${esc(ds)}</small>`:''}</li>`).join('')}</ul></details>`;
+ const tot=groups.reduce((t,g)=>t+g.a.length+2,0);let acc=0,cut=groups.length;
+ groups.forEach((g,i)=>{if(cut===groups.length&&acc+g.a.length/2+1>=tot/2&&i>0)cut=i;acc+=g.a.length+2});
+ $('mA').innerHTML=groups.slice(0,cut).map(html).join('');$('mB').innerHTML=groups.slice(cut).map(html).join('');
+ if(matchMedia('(max-width:700px)').matches)document.querySelectorAll('#menu details').forEach((d,i)=>{if(i)d.open=false})};
+/* sur mobile, ouvrir une catégorie ferme les autres et la garde en vue */
+$('menu').addEventListener('click',e=>{const sm=e.target.closest('summary');if(!sm||!matchMedia('(max-width:700px)').matches)return;const d=sm.parentNode;setTimeout(()=>{if(!d.open)return;document.querySelectorAll('#menu details[open]').forEach(o=>{if(o!==d)o.open=false});const t=d.getBoundingClientRect().top;if(t<70||t>innerHeight*.6)scrollTo({top:scrollY+t-80,behavior:'smooth'})},0)});
+drawCarte($('csv0').textContent);
+if(location.protocol!=='file:')fetch('carte-modele.csv',{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject()).then(drawCarte).catch(()=>{});
 
 const mqt=w=>Array(5).fill(w.map(x=>`${x}<em>·</em>`).join('')).join('');
 $('mq1').innerHTML=mqt(['Braise','Kédjénou','Sauces']);$('mq2').innerHTML=mqt(['Poulet braisé','Attiéké','Alloco']);
-$('cols').innerHTML=[['poulet1','Braiser','Au charbon','Poulets, poissons et escargots braisés lentement, dorés et parfumés.'],['plateau','Brocheter','À la minute','Poulet ou escargot, grillés sur le moment, en deux portions.'],['graine','Mijoter','À l’étouffée','Kédjénous et grandes sauces : graine, arachide, claire, djoumgblé…'],['escargots','Sauter','Tomate pimentée','Escargots et crevettes sautés, relevés à la sauce tomate.'],['crev','Accompagner','Pour compléter','Attiéké, alloco, igname, foutou, placali, frites.']].map(([im,t,s,d],i)=>`<div class="col"><div class="cl" data-r style="--d:${i*.1}s"><img src="${IMG[im]}" referrerpolicy="no-referrer" alt=""></div><h3>${t}</h3><small>${s}</small><p>${d}</p></div>`).join('');
+$('cols').innerHTML=[['poulet1','Braiser','Au charbon','Poulets, poissons et escargots braisés lentement, dorés et parfumés.'],['plateau','Brocheter','À la minute','Poulet ou escargot, grillés sur le moment, en deux portions.'],['graine','Mijoter','À l’étouffée','Kédjénous et grandes sauces : graine, arachide, claire, djoumgblé…'],['escargots','Sauter','Tomate pimentée','Escargots et crevettes sautés, relevés à la sauce tomate.'],['crev','Accompagner','Pour compléter','Attiéké, alloco, igname, foutou, placali, frites.']].map(([im,t,s,d],i)=>`<div class="col"><div class="cl" data-r style="--d:${i*.1}s"><img loading="lazy" decoding="async" src="${IMG[im]}" alt=""></div><h3>${t}</h3><small>${s}</small><p>${d}</p></div>`).join('');
 const gl=[['hero',16/9],['poulet1',4/5],['crev',1],['paella',4/5],['poulet2',3/2],['plateau',4/5],['escargots',1],['brochettes2',4/5],['salade',1],['graine',4/5]],ghs=['clamp(200px,24vw,340px)','clamp(240px,30vw,420px)','clamp(180px,20vw,290px)'];
-$('gt').innerHTML=[...gl,...gl].map(([im,a],i)=>`<figure class="g" style="--h:${ghs[i%3]};--a:${a}"><img src="${IMG[im]}" referrerpolicy="no-referrer" alt=""></figure>`).join('');
+$('gt').innerHTML=[...gl,...gl].map(([im,a],i)=>`<figure class="g" style="--h:${ghs[i%3]};--a:${a}"><img loading="lazy" decoding="async" src="${IMG[im]}" alt=""></figure>`).join('');
 
 /* composeur */
 const mains=[['m1','Demi-poulet braisé',3000],['m2','Poulet braisé entier',6000],['m3','Demi-poulet grillé',3000],['m4','Poulet grillé entier',6000],['m5','Poisson braisé',2500,1],['m6','Brochettes de poulet',3500]];
@@ -355,8 +456,8 @@ const build=()=>{
  const tot=(mk[2]+ex.reduce((s,x)=>s+x[2],0))*n,pre=mk[3]?'dès ':'';
  const lines=[[mk[0],q+mk[1],fc(mk[2]*n)],...ex.map(x=>[x[0],q+x[1],x[2]?'+'+fc(x[2]*n):'—'])];
  $('stack').innerHTML=`<div class="tk"><div class="tkh">Le Charbon<br>Chez Jeanine</div><div class="tkd">Votre commande</div>${lines.map(([k,l,p])=>`<div class="tl${k===last?' new':''}"><span>${l}</span><span>${p}</span></div>`).join('')}<div class="tt2"><span>Total</span><span>${pre}${fc(tot)}</span></div>${$('e1').checked?'<div class="tkn">Attiéké : prix indiqué au comptoir</div>':''}</div>`;
- $('price').textContent=pre+fc(tot);$('pc').textContent=n+(n>1?' assiettes':' assiette');
- $('wao').href=wa(`Bonjour LE CHARBON CHEZ JEANINE (Marcory), je souhaite commander ${n} assiette${n>1?'s':''} : ${[mk[1],...ex.map(x=>x[1])].join(', ')}. Total estimé : ${pre}${fc(tot)}${$('e1').checked?' (attiéké au prix du comptoir)':''}.`);last=''};
+ $('price').textContent=pre+fc(tot);$('btot').textContent=pre+fc(tot);$('pc').textContent=n+(n>1?' assiettes':' assiette');
+ $('wao').href=wa(`Bonjour LE CHARBON CHEZ JEANINE (Marcory), je souhaite commander ${n} assiette${n>1?'s':''} : ${[mk[1],...ex.map(x=>x[1])].join(', ')}. Total estimé : ${pre}${fc(tot)}${$('e1').checked?' (attiéké au prix du comptoir)':''}.`);$('bsend').href=$('wao').href;last=''};
 const fx=()=>{for(const [el,c] of [[$('stack'),'sq'],[$('price'),'bump']]){el.classList.remove(c);void el.offsetWidth;el.classList.add(c)}};
 $('o1').addEventListener('change',e=>{last=e.target.id;build();fx()});
 $('o2').addEventListener('change',e=>{last=e.target.checked?e.target.id:'';build();fx()});
@@ -368,8 +469,8 @@ build();
 const days=['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche'],hh=h=>h+' h';
 const d=new Date(),di=(d.getDay()+6)%7,hn=d.getHours()+d.getMinutes()/60,op=hn>=9&&hn<20;
 $('hours').innerHTML=days.map((x,i)=>`<li class="${i===di?'now':''}"><span>${x}</span><span>9 h – 20 h</span></li>`).join('');
-$('open').textContent=op?'Ouvert en ce moment':'Fermé en ce moment';$('today').textContent='Aujourd’hui · 9 h – 20 h';
-$('hs').textContent=op?'Ouvert · jusqu’à 20 h':'Fermé · ouvre à 9 h';if(!op){$('open').style.setProperty('--c','#e0614a');$('hs').style.setProperty('--c','#e0614a')}
+$('open').textContent=op?'Ouvert en ce moment · jusqu’à 20 h':hn<9?'Fermé · ouvre à 9 h':'Fermé · ouvre demain à 9 h';$('today').textContent='Aujourd’hui · 9 h – 20 h';
+$('hs').textContent=op?'Ouvert · jusqu’à 20 h':hn<9?'Fermé · ouvre à 9 h':'Fermé · ouvre demain à 9 h';$('phs').textContent=$('hs').textContent+' · Marcory';if(!op){$('open').style.setProperty('--c','#e0614a');$('hs').style.setProperty('--c','#e0614a')}
 $('form').addEventListener('submit',e=>{e.preventDefault();window.open(wa(`Bonjour LE CHARBON CHEZ JEANINE, je m’appelle ${$('nm').value.trim()}. ${$('md').value}. Ma commande : ${$('cm').value.trim()}.`),'_blank','noopener');$('ok').textContent='Ouverture de WhatsApp pour envoyer votre commande.'});
 
 const pan=$('panel'),tg=o=>{pan.classList.toggle('op',o);$('mb').setAttribute('aria-expanded',o)};
@@ -381,11 +482,15 @@ document.querySelectorAll('[data-r]').forEach(e=>io.observe(e));
 const cv=$('sp'),g=cv.getContext('2d'),sps=[];let cw=0,ch=0;
 new ResizeObserver(()=>{const r=cv.getBoundingClientRect(),dp=Math.min(devicePixelRatio||1,2);cw=r.width;ch=r.height;cv.width=cw*dp;cv.height=ch*dp;g.setTransform(dp,0,0,dp,0,0)}).observe(cv);
 const mk=()=>({x:cw*(.3+Math.random()*.4),y:ch*(.5+Math.random()*.15),vx:(Math.random()-.5)*.5,vy:-(.35+Math.random()*1.2),l:0,L:110+Math.random()*170,r:.5+Math.random()*1.5,w:Math.random()*6});
-const hd=$('hd'),bar=$('bar');let ly=scrollY,mqy=0;
+/* clavier ouvert : la barre du bas s'efface */
+addEventListener('focusin',e=>{if(e.target.matches('input:not([type=checkbox]):not([type=radio]),select,textarea'))$('bar').classList.add('kb')});addEventListener('focusout',()=>$('bar').classList.remove('kb'));
+const cmp=$('composer'),hd=$('hd'),bar=$('bar'),pfs=[...document.querySelectorAll('.pic')];let ly=scrollY;
 const loop=()=>{const y=scrollY,H=innerHeight;
  hd.classList.toggle('sc',y>40);if(Math.abs(y-ly)>6){hd.classList.toggle('hid',y>ly&&y>H*.6&&!pan.classList.contains('op'));ly=y}
  bar.classList.toggle('vis',y>H*.7);
- if(M){const r=$('mq').getBoundingClientRect();if(r.bottom>0&&r.top<H){const q=H-r.top;$('mq1').style.transform=`translate3d(${-q*.45-100}px,0,0)`;$('mq2').style.transform=`translate3d(${q*.45-1600}px,0,0)`}
+ {const r=cmp.getBoundingClientRect();bar.classList.toggle('cv',r.top<H*.55&&r.bottom>H*.45)}
+ if(M){for(let i=0;i<pfs.length-1;i++){const h=pfs[i].offsetHeight,st=parseFloat(getComputedStyle(pfs[i]).top)||0,k=Math.min(1,Math.max(0,(st+h-pfs[i+1].getBoundingClientRect().top)/h));pfs[i].style.transform=k?`scale(${(1-k*.07).toFixed(4)})`:'';pfs[i].style.setProperty('--dk',(k*.6).toFixed(3))}
+  const r=$('mq').getBoundingClientRect();if(r.bottom>0&&r.top<H){const q=H-r.top;$('mq1').style.transform=`translate3d(${-q*.45-100}px,0,0)`;$('mq2').style.transform=`translate3d(${q*.45-1600}px,0,0)`}
   if(y<H*1.1&&cw){g.clearRect(0,0,cw,ch);if(sps.length<(cw<700?22:44)&&Math.random()<.5)sps.push(mk());g.globalCompositeOperation='lighter';
    for(let i=sps.length-1;i>=0;i--){const p=sps[i];p.l++;p.w+=.05;p.x+=p.vx+Math.sin(p.w)*.35;p.y+=p.vy;p.vy*=.997;const k=p.l/p.L;if(k>=1){sps.splice(i,1);continue}g.fillStyle=`rgba(255,${Math.round(170-k*90)},${Math.round(80-k*50)},${(Math.sin(Math.PI*k)*.9).toFixed(3)})`;g.beginPath();g.arc(p.x,p.y,p.r*(1-k*.5),0,6.283);g.fill()}
    g.globalCompositeOperation='source-over'}}
